@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechCart Nepal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <div class="brand">🛒 Tech<b>Cart</b></div>
+    <button class="icon-btn" id="openCartBtn">🛍 Cart <span class="badge" id="cartCount">0</span></button>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+  <nav class="drawer-menu" id="drawerMenu">
+    <div class="menu-head"><div class="brand">🛒 Tech<b>Cart</b></div><button class="close-btn" id="closeMenuBtn">✕</button></div>
+    <button class="menu-link is-active" data-cat="all">All Products</button>
+    <button class="menu-link" data-cat="mobile">Mobiles</button>
+    <button class="menu-link" data-cat="pc">Desktop PCs</button>
+    <button class="menu-link" data-cat="laptop">Laptops</button>
+    <div class="menu-sep"></div>
+    <button class="menu-link" id="menuCartBtn">My Cart</button>
+    <button class="menu-link" id="menuClearBtn">Clear Cart</button>
+    <button class="menu-link" id="menuTopBtn">Back to Top</button>
+    <p class="menu-note">Cart uses localStorage. Selected category uses sessionStorage.</p>
+  </nav>
+
+  <section class="hero">
+    <h1>Shop Mobiles, PCs <span>&amp; Laptops</span></h1>
+    <p>Choose your product, add it to the cart and checkout. Simple online shopping demo.</p>
+  </section>
+
+  <div class="filters" id="filters">
+    <button class="chip is-active" data-cat="all">All</button>
+    <button class="chip" data-cat="mobile">📱 Mobiles</button>
+    <button class="chip" data-cat="pc">🖥 PCs</button>
+    <button class="chip" data-cat="laptop">💻 Laptops</button>
+  </div>
+
+  <main class="grid" id="grid"></main>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart" id="cartDrawer">
+    <div class="cart-head"><h2>🛍 Your Cart <span class="badge" id="cartCount2">0</span></h2><button class="close-btn" id="closeCartBtn">✕</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="sum-row"><span>Subtotal</span><span id="subtotal">Rs. 0</span></div>
+      <div class="sum-row"><span>Shipping</span><span id="shipping">Rs. 0</span></div>
+      <div class="sum-row"><span>VAT (13%)</span><span id="tax">Rs. 0</span></div>
+      <div class="sum-row total"><span>Total</span><span id="total">Rs. 0</span></div>
+      <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout →</button>
+      <button class="clear-btn" id="clearCartBtn">Empty Cart</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
